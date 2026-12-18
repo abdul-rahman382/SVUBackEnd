@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SVUBackEnd": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
